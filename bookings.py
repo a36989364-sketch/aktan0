@@ -1,5 +1,6 @@
-booking_id = input("Жокко чыгара турган брондун ID'син жазыңыз: ")
-
+if not bookings:
+    print("Брондордун тизмеси бош!")
+    return bookingsbooking_id = input("Жокко чыгара турган брондун ID'син жазыңыз: ")
 for booking in bookings:
     if str(booking.get("id")) == booking_id:
         bookings.remove(booking)
